@@ -1,0 +1,39 @@
+Project : Disease Detection in plants
+
+This project demonstrates how Java can be used to detect plant disease using:
+- Sensor-generated data
+- Logical evaluation
+- Automated differential diagnosis
+- Text file based reporting
+
+Phase 1: File handling for Plant Health Records
+
+In this phase, we build the basic input/output structure to store plant sensor readings such as:
+- Leaf Moisture Content
+- Soil pH
+- Temperature
+- Humidity
+- Leaf Color Index(LCI)
+
+Phase 2: Logical Parameter Analysis
+
+In this phase, we define " healthy range thresholds " and write java logic to classify each parameter as " Low / Normal / High ".
+
+Logical threshold:-
+Parameter    Low  Normal  High
+Leaf Moisture(%)    <30  30-60  >60
+Soil pH    <5.5  5.5-7.0  >7.0
+Temperature(C)    <18  18-30  >30
+Humidity(%)    <40  40-70  >70
+Leaf Color Index    <35  35-55  >55
+
+Phase 3: Differential Diagnosis & Summary
+
+This phase introduces " rule-based plant disease detection " using patterns in the abnormal values.
+
+Rule table(Simplified):-
+Abnormal Pattern        Probable Issue
+Low moisture + High temperature        Water stress / Drought
+Low pH + Low Leaf Color        Nutrient Deficiency(Nitrogen)
+High Humidity + High temperature        Fungal Disease Risk
+High Leaf Color Index        Pest Infestation / Chlorophyll Buildup

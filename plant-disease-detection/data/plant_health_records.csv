@@ -1,0 +1,3 @@
+plantId,timeStamp,leafMoistureContent,soilPh,temperature,humidity,leafColorIndex
+101,2025-12-10T16:44:13.9418887,50.0,7.0,25.0,45.0,30.0
+101,2025-12-10T16:45:54.0907406,50.0,8.0,35.0,89.0,59.0
